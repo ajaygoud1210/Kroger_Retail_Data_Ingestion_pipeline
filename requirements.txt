@@ -1,0 +1,10 @@
+streamlit
+pydantic
+pandas
+pyarrow
+openpyxl
+pillow
+pytesseract
+pypdfium2
+opencv-python-headless
+google-genai

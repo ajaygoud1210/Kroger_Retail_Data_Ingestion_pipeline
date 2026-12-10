@@ -1,0 +1,23 @@
+# Byte-compiled / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Secrets & environment files
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local pipeline data & generated outputs
+data/raw/*
+data/extracted_text/*
+data/processed/*
+data/quarantine/*
+!data/**/.gitkeep
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
